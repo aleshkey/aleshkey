@@ -4,7 +4,7 @@
 ### Java Backend Developer | Distributed Systems & Microservices
 
 [![Telegram](https://img.shields.io/badge/Telegram-@a1eshkey-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/aleshkey)
-[![Phone](https://img.shields.io/badge/Phone-+375%2025%20670--27--38-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+375299110771)
+[![Phone](https://img.shields.io/badge/Phone-+375%2029%20911--07--71-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+375299110771)
 
 </div>
 
